@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7（7）班网</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <h1 class="title">7（7）网</h1>
+        <p class="subtitle">优秀同学展示平台</p>
+    </header>
+
+    <main class="main-content">
+        <!-- 随机点名功能 -->
+        <div class="random-call-container">
+            <h2>随机点名</h2>
+            <div class="call-display">
+                <div id="current-student" class="current-student">点击开始点名</div>
+                <div class="call-controls">
+                    <button id="start-call" class="call-btn start-btn">开始点名</button>
+                    <button id="stop-call" class="call-btn stop-btn" disabled>停止点名</button>
+                    <button id="reset-call" class="call-btn reset-btn">重置</button>
+                </div>
+                <div class="called-list">
+                    <h3>已点名单</h3>
+                    <ul id="called-students"></ul>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2024 7（7）班网 - 制作：李政轩 - 版权所有</p>
+    </footer>
+
+    <script src="settings.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

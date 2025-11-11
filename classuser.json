@@ -1,0 +1,11 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "张瑾妍",
+      "achievement": "优秀班干部",
+      "description": "很负责，自控力强",
+      "avatar": "👨‍🎓"
+    }
+  ]
+}
